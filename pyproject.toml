@@ -116,6 +116,9 @@ a2a = ["agent-framework-a2a==1.0.0b251211"]
 declarative = ["agent-framework-declarative==1.0.0b251211"]
 azurefunctions = ["agent-framework-azurefunctions==1.0.0b251211"]
 
+# Floo sandbox code execution (FlooSandboxTool)
+floo = ["floo-sandbox>=0.2.0"]
+
 # Evaluation and testing
 evaluation = ["azure-ai-evaluation>=1.12.0,<2.0"]
 
